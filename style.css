@@ -353,3 +353,6 @@ form.contact-form button:hover { background: var(--salvia-scuro); }
   .cards { grid-template-columns: 1fr 1fr 1fr; }
   .header-inner { flex-wrap: nowrap; justify-content: space-between; }
 }
+
+.article-photo { margin: 1.4em 0; }
+.article-photo img { width: 100%; height: auto; display: block; border-radius: 14px; }
