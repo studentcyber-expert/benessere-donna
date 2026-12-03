@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatti — Benessere Donna | Scrivici e seguici su Facebook</title>
+  <meta name="description" content="Vuoi scriverci o seguirci? Trovi Benessere Donna su Facebook, con consigli quotidiani sul benessere intimo femminile e uno spazio sereno per le domande.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://benesseredonna.vercel.app/contatti.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Benessere Donna">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Contatti — Benessere Donna | Scrivici e seguici su Facebook">
+  <meta property="og:description" content="Vuoi scriverci o seguirci? Trovi Benessere Donna su Facebook, con consigli quotidiani sul benessere intimo femminile e uno spazio sereno per le domande.">
+  <meta property="og:url" content="https://benesseredonna.vercel.app/contatti.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23f3d7e0'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='%23a8435f'%3E%E2%9D%A4%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">🌸 Benessere Donna
+      <span class="brand-sub">BENESSERE INTIMO FEMMINILE</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigazione principale">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cistite-perche-ritorna.html">Cistite</a></li>
+        <li><a href="rimedi-naturali-cistite.html">Rimedi naturali</a></li>
+        <li><a href="cistite-o-candida.html">Cistite o candida</a></li>
+        <li><a href="cosa-mangiare-cistite.html">Alimentazione</a></li>
+        <li><a href="benessere-intimo-dopo-40-anni.html">Dopo i 40 anni</a></li>
+        <li><a href="chi-siamo.html">Chi siamo</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="article-wrap page">
+  <h1>Contatti</h1>
+
+  <p class="lead">Hai una domanda, un suggerimento o un argomento che vorresti vedere trattato sul sito? Scrivici: ti leggiamo con piacere.</p>
+
+  <h2>Il modo più semplice: Facebook</h2>
+  <p>Il canale più rapido per raggiungerci è la nostra pagina Facebook <strong>Benessere Donna Italia</strong>: puoi seguirla per i consigli quotidiani sul benessere intimo femminile e scriverci un messaggio privato da lì. È anche il posto dove la community si ritrova e dove puoi proporre i temi che ti stanno più a cuore.</p>
+  <p>Ti ricordiamo che non possiamo rispondere a domande mediche personali né dare indicazioni su casi specifici: per i tuoi sintomi, il riferimento giusto è sempre il tuo medico o il ginecologo. Possiamo però accogliere volentieri richieste di approfondimento generale, che potremmo trasformare in un nuovo articolo utile per tutte.</p>
+
+  <h2>Scrivici dal sito</h2>
+  <p>Puoi anche usare il modulo qui sotto per lasciarci un messaggio.</p>
+
+  <form class="contact-form" id="contactForm" novalidate>
+    <label for="nome">Il tuo nome</label>
+    <input type="text" id="nome" name="nome" autocomplete="name" required>
+
+    <label for="email">La tua email</label>
+    <input type="email" id="email" name="email" autocomplete="email" required>
+
+    <label for="messaggio">Il tuo messaggio</label>
+    <textarea id="messaggio" name="messaggio" rows="6" required></textarea>
+
+    <button type="submit">Invia il messaggio</button>
+    <p class="form-note" id="formNote">Nota: il modulo è in fase di attivazione e al momento non invia ancora i messaggi. Per contattarci subito, ti invitiamo a usare la pagina Facebook <strong>Benessere Donna Italia</strong>.</p>
+  </form>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('formNote').textContent = 'Grazie per averci scritto! Il modulo è in fase di attivazione e il messaggio non è stato inviato: per raggiungerci subito, scrivici sulla pagina Facebook "Benessere Donna Italia".';
+    });
+  </script>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav aria-label="Collegamenti utili">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chi-siamo.html">Chi siamo</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+      </ul>
+    </nav>
+    <p>Seguici anche su Facebook: <strong>Benessere Donna Italia</strong>, con consigli quotidiani sul benessere femminile.</p>
+    <p>Le informazioni pubblicate su questo sito hanno scopo puramente informativo e non sostituiscono in alcun modo il parere del medico.</p>
+    <p>© 2026 Benessere Donna — Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+</body>
+</html>
