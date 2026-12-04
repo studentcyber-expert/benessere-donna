@@ -356,3 +356,8 @@ form.contact-form button:hover { background: var(--salvia-scuro); }
 
 .article-photo { margin: 1.4em 0; }
 .article-photo img { width: 100%; height: auto; display: block; border-radius: 14px; }
+
+/* Ad slots (Adsterra) */
+.ad-slot{display:flex;justify-content:center;margin:18px auto;max-width:100%;overflow:hidden}
+.ad-mobile{display:none}
+@media (max-width:767px){.ad-desktop{display:none}.ad-mobile{display:flex}}
